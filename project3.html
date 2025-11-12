@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project Three — Smart Portfolio UI</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    /* Custom enhancements for this page */
+    .hero {
+      background: linear-gradient(135deg, rgba(37,99,235,0.9), rgba(14,30,70,0.9)),
+                  url("https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=2000&q=80")
+                  center/cover no-repeat;
+      color: #fff;
+      padding: 6rem 0;
+      border-radius: 0 0 18px 18px;
+    }
+    .feature-card {
+      border: none;
+      box-shadow: 0 6px 18px rgba(15,23,42,0.06);
+      border-radius: 12px;
+    }
+    .stat {
+      text-align: center;
+      padding: 1.5rem;
+      border-radius: 12px;
+      background: #f8fafc;
+    }
+    .testimonial {
+      background: #ffffff;
+      border-left: 4px solid #2563eb;
+      padding: 1.5rem;
+      border-radius: 8px;
+    }
+    .screenshot {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">My Bootstrap UI</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <header class="hero mb-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <h1 class="display-5 fw-bold">Project Three — Smart Portfolio Dashboard</h1>
+          <p class="lead mt-3">A dynamic and responsive dashboard designed for freelancers and creatives to showcase their work effectively with analytics insights and elegant UI design.</p>
+          <div class="mt-4">
+            <a href="#overview" class="btn btn-light btn-lg me-2">Explore Details</a>
+            <a href="contact.html" class="btn btn-outline-light btn-lg">Contact Me</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="container mb-5">
+
+    <!-- Overview -->
+    <section id="overview" class="mb-5">
+      <h2>Project Overview</h2>
+      <p class="text-muted">The Smart Portfolio Dashboard was created to simplify portfolio management for freelancers and small teams. It features modular components, customizable themes, and live project statistics for a professional online presence.</p>
+
+      <ul>
+        <li><strong>Client:</strong> Personal project</li>
+        <li><strong>Role:</strong> Full Stack Developer & Designer</li>
+        <li><strong>Duration:</strong> 4 weeks</li>
+      </ul>
+    </section>
+
+    <!-- Features -->
+    <section class="mb-5">
+      <h3>Key Features</h3>
+      <div class="row g-4 mt-3">
+        <div class="col-md-4">
+          <div class="card feature-card h-100">
+            <div class="card-body">
+              <h5>Interactive Dashboard</h5>
+              <p class="text-muted">Real-time stats, live preview cards, and adaptive layout with a responsive grid system.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card feature-card h-100">
+            <div class="card-body">
+              <h5>Customizable Themes</h5>
+              <p class="text-muted">Multiple color palettes and typography settings controlled via CSS variables.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card feature-card h-100">
+            <div class="card-body">
+              <h5>Analytics Integration</h5>
+              <p class="text-muted">Displays project engagement metrics fetched dynamically with JavaScript and APIs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Development Process -->
+    <section class="mb-5">
+      <h3>Development Process</h3>
+      <p class="text-muted">The project followed an agile design approach — beginning with low-fidelity wireframes, then progressively enhancing UI components. Focus was given to accessibility and maintaining lightweight performance without external JS frameworks.</p>
+
+      <div class="row mt-4">
+        <div class="col-md-4">
+          <div class="stat shadow-sm">
+            <h4>+40%</h4>
+            <p class="text-muted mb-0">Improved portfolio engagement</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="stat shadow-sm">
+            <h4>3.5s</h4>
+            <p class="text-muted mb-0">Average page load time</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="stat shadow-sm">
+            <h4>100%</h4>
+            <p class="text-muted mb-0">WCAG accessibility score</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Design Insights -->
+    <section class="mb-5">
+      <h3>Design Insights</h3>
+      <p class="text-muted">I adopted a clean, minimalistic design system emphasizing visual hierarchy and whitespace. Cards were designed to be reusable and responsive, adapting well to both desktop and mobile screens.</p>
+
+      <div class="testimonial mt-4">
+        <p>"The dashboard is intuitive, elegant, and perfectly balanced between aesthetics and usability. It helped me attract new clients and manage my portfolio effortlessly!"</p>
+        <p class="text-muted mb-0"><strong>— Early User Feedback</strong></p>
+      </div>
+    </section>
+
+   
+   <!-- Screenshots -->
+<section class="mb-5">
+  <h3>Screenshots</h3>
+  <p class="text-muted">A few snapshots from the Smart Portfolio Dashboard interface showcasing modern UI layouts.</p>
+
+  <div class="row g-3 mt-3">
+    <!-- Screenshot 1 -->
+    <div class="col-md-4">
+      <img 
+        src="https://images.unsplash.com/photo-1591696205602-2f950c417cb9?auto=format&fit=crop&w=800&q=80" 
+        alt="Dashboard Overview" 
+        class="screenshot shadow-sm"
+        onerror="this.onerror=null; this.src='https://via.placeholder.com/800x500.png?text=Dashboard+Overview';">
+    </div>
+
+    <!-- Screenshot 2 -->
+    <div class="col-md-4">
+      <img 
+        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80"
+        alt="Analytics Dashboard"
+        class="screenshot shadow-sm"
+        onerror="this.onerror=null; this.src='https://via.placeholder.com/800x500.png?text=Analytics+Dashboard';">
+    </div>
+
+    <!-- Screenshot 3 -->
+    <div class="col-md-4">
+      <img 
+        src="https://images.unsplash.com/photo-1587620962725-abab7fe55159?auto=format&fit=crop&w=800&q=80"
+        alt="Workspace View"
+        class="screenshot shadow-sm"
+        onerror="this.onerror=null; this.src='https://via.placeholder.com/800x500.png?text=Workspace+View';">
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- Tech Stack -->
+    <section class="mb-5">
+      <h3>Tech Stack</h3>
+      <p class="text-muted">This project was implemented using the latest web standards for maintainability and speed.</p>
+      <div class="mb-3">
+        <span class="badge bg-primary me-2">HTML5</span>
+        <span class="badge bg-secondary me-2">Bootstrap 5</span>
+        <span class="badge bg-secondary me-2">CSS</span>
+        <span class="badge bg-secondary me-2">JavaScript</span>
+        <span class="badge bg-secondary">Unsplash API</span>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="text-center p-5 bg-light rounded shadow-sm">
+      <h4>Interested in similar UI projects?</h4>
+      <p class="text-muted mb-3">I can help design and develop fast, elegant interfaces tailored to your brand.</p>
+      <a href="contact.html" class="btn btn-primary btn-lg me-2">Get in Touch</a>
+      <a href="index.html" class="btn btn-outline-secondary btn-lg">Back to Home</a>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="py-4 bg-light">
+    <div class="container text-center">
+      <small>© 2025 MyProject — Built with Bootstrap 5</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

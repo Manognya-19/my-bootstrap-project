@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project One — Polished UI</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Optional: your site stylesheet (keeps visual consistency) -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    /* Small page-specific styles to tidy the layout */
+    .project-hero {
+      background: linear-gradient(180deg, rgba(9,30,66,0.85), rgba(37,99,235,0.85)), url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      color: #fff;
+      padding: 5rem 0;
+      border-radius: 0 0 18px 18px;
+    }
+    .tech-badge { margin: .15rem; }
+    .screenshot { height: 300px; object-fit: cover; width: 100%; border-radius: .5rem; }
+    .meta-list li { margin-bottom: .25rem; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR (matches site) -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">My Bootstrap UI</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="project-hero mb-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <h1 class="display-5 fw-bold">Project One — Component Remix</h1>
+          <p class="lead">A responsive UI kit created by recombining Bootstrap components to build a clean, accessible, and reusable design system.</p>
+
+          <div class="d-flex gap-2 mt-3">
+            <a href="#overview" class="btn btn-light btn-lg">Overview</a>
+            <a href="#screenshots" class="btn btn-outline-light btn-lg">Screenshots</a>
+          </div>
+
+          <ul class="list-unstyled text-white-50 mt-4 meta-list">
+            <li><strong>Role:</strong> UI Developer & Designer</li>
+            <li><strong>Duration:</strong> 3 weeks</li>
+            <li><strong>Deliverables:</strong> Responsive landing page, forms, and reusable card components</li>
+          </ul>
+        </div>
+
+        <div class="col-lg-5 d-none d-lg-block text-end">
+          <!-- small product shot or mockup -->
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=80" alt="Mockup" class="img-fluid rounded shadow-lg" style="max-width: 360px;">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="container mb-5">
+
+    <!-- Overview + Goals -->
+    <section id="overview" class="row g-4 align-items-start mb-5">
+      <div class="col-lg-8">
+        <h2>Project Overview</h2>
+        <p class="lead text-muted">This project demonstrates how to build polished, production-ready UI using Bootstrap 5 primitives. The focus was on composition: creating a small set of components (hero, cards, forms, navbar) and combining them to form responsive pages.</p>
+
+        <h5 class="mt-4">Goals</h5>
+        <ul>
+          <li>Design a consistent visual language (spacing, typography, color).</li>
+          <li>Create reusable card and form components that are accessible and responsive.</li>
+          <li>Keep the markup simple so the pages are easy to maintain.</li>
+        </ul>
+
+        <h5 class="mt-4">Key Features</h5>
+        <div class="row">
+          <div class="col-md-6">
+            <ul>
+              <li>Responsive hero with CTA</li>
+              <li>Re-usable card layout for projects</li>
+              <li>Accessible form with client-side success feedback</li>
+            </ul>
+          </div>
+          <div class="col-md-6">
+            <ul>
+              <li>Lightweight CSS variables for theming</li>
+              <li>Clean, readable typography</li>
+              <li>Mobile-first design</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <aside class="col-lg-4">
+        <div class="card">
+          <div class="card-body">
+            <h6 class="card-title">Project Details</h6>
+            <p class="mb-1"><strong>Status:</strong> Completed</p>
+            <p class="mb-1"><strong>Team:</strong> Solo</p>
+            <p class="mb-1"><strong>Role:</strong> Design & Development</p>
+            <hr>
+            <h6>Quick links</h6>
+            <a class="btn btn-sm btn-outline-primary d-block mb-2" href="index.html">Back to portfolio</a>
+            <a class="btn btn-sm btn-primary d-block" href="contact.html">Contact about this project</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Screenshots -->
+    <section id="screenshots" class="mb-5">
+      <h3>Screenshots</h3>
+      <p class="text-muted">Preview of responsive states and components.</p>
+
+      <div id="projectCarousel" class="carousel slide shadow-sm rounded" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=80" class="d-block w-100 screenshot" alt="Dashboard">
+          </div>
+          <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1505685296765-3a2736de412f?auto=format&fit=crop&w=1400&q=80" class="d-block w-100 screenshot" alt="Components">
+          </div>
+          <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1400&q=80" class="d-block w-100 screenshot" alt="Team">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#projectCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#projectCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Tech stack -->
+    <section class="mb-5">
+      <h3>Tech Stack</h3>
+      <p class="text-muted">Tools and libraries used while building the project.</p>
+
+      <div class="mb-3">
+        <span class="badge bg-primary tech-badge">Bootstrap 5</span>
+        <span class="badge bg-secondary tech-badge">HTML5</span>
+        <span class="badge bg-secondary tech-badge">CSS</span>
+        <span class="badge bg-secondary tech-badge">JavaScript</span>
+        <span class="badge bg-secondary tech-badge">Unsplash (assets)</span>
+      </div>
+
+      <h5 class="mt-3">Why these choices?</h5>
+      <p class="text-muted">Bootstrap provides accessible patterns and responsive utilities which make prototyping and production-ready components fast. The page keeps JavaScript minimal to keep the codebase maintainable.</p>
+    </section>
+
+    <!-- Challenges & outcomes -->
+    <section class="mb-5">
+      <div class="row">
+        <div class="col-md-6">
+          <h4>Challenges</h4>
+          <ul>
+            <li>Creating a compact, reusable card that works in varied content lengths.</li>
+            <li>Balancing visual polish with a small CSS footprint.</li>
+            <li>Ensuring form accessibility and keyboard interaction.</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <h4>Outcomes</h4>
+          <ul>
+            <li>Delivered a consistent landing and contact flow.</li>
+            <li>Components are easy to reuse across future pages.</li>
+            <li>Performance remained high due to minimal external dependencies.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="p-4 rounded bg-light text-center">
+      <h4 class="mb-2">Want to use this UI for your project?</h4>
+      <p class="mb-3 text-muted">I can adapt the components and theme to match your brand — reach out and we'll discuss requirements.</p>
+      <a href="contact.html" class="btn btn-primary btn-lg">Contact me about Project One</a>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="py-4 bg-light">
+    <div class="container text-center">
+      <small>© 2025 MyProject — Built with Bootstrap 5</small>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
